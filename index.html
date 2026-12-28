@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DEVAN (DEVANAGOUDA) — Computer Science Engineering Student and Aspiring Software Developer at VTU, Hassan, Karnataka. Portfolio, Resume, and Bio-data.">
+  <title>DEVAN — Computer Science Engineering Student | Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23080B12'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%2300A3FF' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='34' fill='%2300A3FF'%3ED%3C/text%3E%3C/svg%3E">
+
+  <!-- Default theme is strictly DARK; light mode is optional via user toggle only -->
+  <script>
+    (function () {
+      var savedTheme = localStorage.getItem('portfolio-theme');
+      document.documentElement.setAttribute('data-theme', savedTheme === 'light' ? 'light' : 'dark');
+    })();
+  </script>
+
+  <!-- Google Fonts: Space Grotesk (single unified font family) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Master Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Subtle Ambient Background -->
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-grid"></div>
+    <div class="ambient-orb ambient-orb--blue" data-parallax="0.06"></div>
+    <div class="ambient-orb ambient-orb--lavender" data-parallax="-0.05"></div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" data-transition>
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span class="brand-text">
+          <span class="brand-name">DEVAN</span>
+          <span class="brand-sub">CSE · VTU HASSAN</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link is-active" data-nav="home" data-transition>Home</a>
+        <a href="resume.html" class="nav-link" data-nav="resume" data-transition>Resume</a>
+        <a href="biodata.html" class="nav-link" data-nav="biodata" data-transition>Bio-data</a>
+        <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+        <span class="nav-underline" aria-hidden="true"></span>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light theme" aria-pressed="false" title="Switch Theme">
+          <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobileNav">
+          <span class="hamburger" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="nav-mobile" id="mobileNav" aria-label="Mobile Navigation">
+    <ul class="nav-mobile-list">
+      <li><a href="index.html" class="nav-mobile-link is-active" data-transition><span>Home</span><span class="nav-mobile-index">01</span></a></li>
+      <li><a href="resume.html" class="nav-mobile-link" data-transition><span>Resume</span><span class="nav-mobile-index">02</span></a></li>
+      <li><a href="biodata.html" class="nav-mobile-link" data-transition><span>Bio-data</span><span class="nav-mobile-index">03</span></a></li>
+      <li><a href="#contact" class="nav-mobile-link"><span>Contact</span><span class="nav-mobile-index">04</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+    <!-- ================================================================
+         HERO SECTION
+         ================================================================ -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>3rd Year B.E. CSE · VTU Hassan</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-heading">
+            <span class="hero-kicker">HELLO, I'M</span>
+            <span class="hero-name text-gradient">DEVAN</span>
+          </h1>
+
+          <p class="hero-tagline">DREAM • LEARN • ACHIEVE</p>
+
+          <p class="hero-role">
+            Computer Science Engineering Student | Aspiring Software Developer
+          </p>
+
+          <p class="hero-intro">
+            Passionate about technology, creative web experiences and problem-solving. Always exploring new possibilities, learning modern technologies and transforming ideas into meaningful digital experiences.
+          </p>
+
+          <div class="hero-actions">
+            <a href="resume.html" class="btn btn--primary" data-transition>
+              <span>Resume</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn--secondary">
+              <span>Contact</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Full Name</span>
+              <span class="hero-meta-value">DEVANAGOUDA</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">University</span>
+              <span class="hero-meta-value">VTU, Hassan</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Location</span>
+              <span class="hero-meta-value">Hassan, Karnataka</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="portrait-neon-glow" aria-hidden="true"></div>
+          <div class="hero-particles" aria-hidden="true">
+            <span class="particle particle--1"></span>
+            <span class="particle particle--2"></span>
+            <span class="particle particle--3"></span>
+            <span class="particle particle--4"></span>
+            <span class="particle particle--5"></span>
+          </div>
+          <figure class="portrait-frame" data-parallax-frame>
+            <div class="portrait-inner">
+              <img src="images/profile.jpg" alt="3D portrait of DEVAN (DEVANAGOUDA) — Dream, Learn, Achieve" class="portrait-img">
+            </div>
+            <figcaption class="portrait-caption">
+              <div>
+                <div class="portrait-caption-title">DEVAN</div>
+                <div class="portrait-caption-sub">DREAM • LEARN • ACHIEVE</div>
+              </div>
+              <span class="badge badge--accent">B.E. CSE</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         A. ABOUT ME SECTION
+         ================================================================ -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 · About Me</span>
+          <h2 class="section-title" id="about-heading">From mechanical foundations to <span class="text-gradient">software engineering.</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-prose reveal">
+            <p>
+              I am <strong>DEVANAGOUDA</strong> (known as <strong>DEVAN</strong>), currently pursuing a <strong>Bachelor of Engineering (B.E.) in Computer Science and Engineering (3rd Year)</strong> at <strong>Visvesvaraya Technological University (VTU)</strong> in Hassan, Karnataka.
+            </p>
+            <p>
+              Prior to Computer Science, I completed a <strong>Diploma in Mechanical Engineering</strong> from <strong>Government Polytechnic, Kushtagi</strong> in 2025 under the Directorate of Technical Education (DTE), Karnataka, graduating with a <strong>9.35 CGPA</strong>.
+            </p>
+            <p>
+              Passionate about technology, creative web experiences and problem-solving, I am focused on building clean, user-centered web applications and academic projects across web development, computer graphics, and computer networks.
+            </p>
+          </div>
+
+          <aside class="about-side reveal" aria-label="About Profile Card and Snapshot">
+            <div class="card about-portrait-card">
+              <img src="images/profile.jpg" alt="DEVAN profile portrait" class="about-portrait-thumb">
+              <div>
+                <div class="portrait-caption-title" style="font-size: 1.05rem;">DEVANAGOUDA</div>
+                <div class="portrait-caption-sub" style="margin-top: 2px;">3rd Year B.E. · CSE (VTU)</div>
+                <div style="margin-top: 8px;"><span class="badge badge--accent">DREAM • LEARN • ACHIEVE</span></div>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3 class="edu-degree" style="margin-bottom: 16px;">Profile Snapshot</h3>
+              <div class="facts-list">
+                <div class="fact-row">
+                  <span class="fact-key">Full Name</span>
+                  <span class="fact-val">DEVANAGOUDA</span>
+                </div>
+                <div class="fact-row">
+                  <span class="fact-key">Department</span>
+                  <span class="fact-val">Computer Science &amp; Engg.</span>
+                </div>
+                <div class="fact-row">
+                  <span class="fact-key">Current Year</span>
+                  <span class="fact-val">3rd Year B.E. (VTU)</span>
+                </div>
+                <div class="fact-row">
+                  <span class="fact-key">Diploma CGPA</span>
+                  <span class="fact-val">9.35 (Mechanical Engg.)</span>
+                </div>
+                <div class="fact-row">
+                  <span class="fact-key">Languages</span>
+                  <span class="fact-val">English, Kannada, Hindi</span>
+                </div>
+                <div class="fact-row">
+                  <span class="fact-key">Location</span>
+                  <span class="fact-val">Hassan, Karnataka</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         B. EDUCATION TIMELINE SECTION
+         ================================================================ -->
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 · Education</span>
+          <h2 class="section-title" id="education-heading">Academic journey &amp; <span class="text-gradient">qualifications.</span></h2>
+          <p class="section-subtitle">
+            A progressive engineering education uniting mechanical fundamentals with computer science and software development.
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <div class="timeline">
+            <article class="timeline-item timeline-item--active">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-meta">
+                <span class="badge badge--accent">Current · 3rd Year</span>
+                <span class="timeline-period">Undergraduate</span>
+              </div>
+              <h3 class="timeline-title">Bachelor of Engineering (B.E.) — Computer Science and Engineering</h3>
+              <p class="timeline-subtitle">Visvesvaraya Technological University (VTU) · Hassan, Karnataka</p>
+              <p class="timeline-note">Pursuing core computer science coursework, web technologies, computer graphics, and computer networks.</p>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-meta">
+                <span class="badge badge--lavender">Completed · 2025</span>
+                <span class="timeline-period">CGPA: 9.35</span>
+              </div>
+              <h3 class="timeline-title">Diploma in Mechanical Engineering</h3>
+              <p class="timeline-subtitle">Government Polytechnic, Kushtagi · Directorate of Technical Education (DTE), Karnataka</p>
+              <p class="timeline-note">Graduated with 9.35 CGPA, building analytical engineering discipline and technical precision.</p>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-meta">
+                <span class="badge">Completed · 2022</span>
+                <span class="timeline-period">Secondary Education</span>
+              </div>
+              <h3 class="timeline-title">SSLC</h3>
+              <p class="timeline-subtitle">Government High School, Koradakera · Karnataka School Examination and Assessment Board (KSEAB)</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         C. TECHNICAL SKILLS SECTION
+         ================================================================ -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 · Technical Skills</span>
+          <h2 class="section-title" id="skills-heading">Core tools &amp; <span class="text-gradient">foundational technologies.</span></h2>
+          <p class="section-subtitle">
+            Honest proficiency across web markup, styling, beginner JavaScript, and technical documentation tools.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card card--interactive skill-card reveal">
+            <div class="skill-head">
+              <h3 class="skill-name">HTML</h3>
+              <span class="skill-level">Core Skill</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="HTML proficiency">
+              <div class="skill-fill" data-level="80"></div>
+            </div>
+            <p class="skill-desc">Semantic HTML5 page architecture, accessible forms, structured tables, and multi-page navigation.</p>
+          </article>
+
+          <article class="card card--interactive skill-card reveal">
+            <div class="skill-head">
+              <h3 class="skill-name">CSS</h3>
+              <span class="skill-level">Core Skill</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-valuenow="76" aria-valuemin="0" aria-valuemax="100" aria-label="CSS proficiency">
+              <div class="skill-fill" data-level="76"></div>
+            </div>
+            <p class="skill-desc">CSS3 layouts using Flexbox and Grid, custom properties, responsive breakpoints, and A4 print styling.</p>
+          </article>
+
+          <article class="card card--interactive skill-card reveal">
+            <div class="skill-head">
+              <h3 class="skill-name">JavaScript</h3>
+              <span class="skill-level">Beginner</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-valuenow="42" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript beginner proficiency">
+              <div class="skill-fill" data-level="42"></div>
+            </div>
+            <p class="skill-desc">Foundational DOM manipulation, event handling, form validation, localStorage, and jQuery UI basics.</p>
+          </article>
+
+          <article class="card card--interactive skill-card reveal">
+            <div class="skill-head">
+              <h3 class="skill-name">Microsoft Word</h3>
+              <span class="skill-level">Proficient</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100" aria-label="Microsoft Word proficiency">
+              <div class="skill-fill" data-level="84"></div>
+            </div>
+            <p class="skill-desc">Structured technical documentation, academic project reports, and clean professional formatting.</p>
+          </article>
+
+          <article class="card card--interactive skill-card reveal">
+            <div class="skill-head">
+              <h3 class="skill-name">Microsoft Excel</h3>
+              <span class="skill-level">Working Knowledge</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="Microsoft Excel proficiency">
+              <div class="skill-fill" data-level="70"></div>
+            </div>
+            <p class="skill-desc">Spreadsheet organization, basic formulas, sorting/filtering, and structured academic data sheets.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         D. FEATURED PROJECTS SECTION (ALL 3 ACADEMIC PROJECTS)
+         ================================================================ -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 · Featured Projects</span>
+          <h2 class="section-title" id="projects-heading">Academic projects &amp; <span class="text-gradient">interactive previews.</span></h2>
+          <p class="section-subtitle">
+            Three academic projects across web development, computer graphics, and computer networks—each with editable technologies and optional link slots.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- PROJECT 01: Sakhi -->
+          <article class="card card--interactive project-card reveal" data-project-id="sakhi">
+            <div>
+              <span class="badge badge--accent" style="margin-bottom: 10px;">Web Application</span>
+              <h3 class="project-title" style="font-size: 1.26rem;">Sakhi – A Multilingual Menstrual Cycle Tracker and PCOS Awareness Screening.</h3>
+            </div>
+
+            <div class="project-preview" aria-label="Sakhi multilingual project preview">
+              <span class="project-preview-label">Preview · Multilingual &amp; Privacy-Focused</span>
+              <div class="sakhi-preview-chips">
+                <span class="sakhi-chip">English</span>
+                <span class="sakhi-chip">ಕನ್ನಡ</span>
+                <span class="sakhi-chip">हिन्दी</span>
+              </div>
+              <p style="font-size: 0.78rem; color: var(--text-muted); text-align: center;">Cycle Log · Symptom Insights · PCOS Screening</p>
+            </div>
+
+            <p style="color: var(--text-secondary); font-size: 0.93rem;">
+              A privacy-focused multilingual web application for menstrual cycle tracking, daily symptom recording, cycle insights and PCOS awareness screening.
+            </p>
+
+            <div>
+              <div class="project-tech-row">
+                <span class="hero-meta-label">Technologies (Editable)</span>
+                <button type="button" class="btn btn--ghost js-edit-tech" style="min-height: 30px; padding: 4px 10px; font-size: 0.75rem;">Edit Tech</button>
+              </div>
+              <p class="js-tech-display" style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--accent-blue); margin-top: 6px;">
+                HTML5, CSS3, JavaScript, Multilingual UI
+              </p>
+              <div class="js-tech-editor" style="display: none; margin-top: 8px;">
+                <input type="text" class="editable-inline-input js-tech-input" style="width: 100%; margin-bottom: 8px;" aria-label="Edit technologies for Sakhi">
+                <div style="display: flex; gap: 8px;">
+                  <button type="button" class="btn btn--primary js-save-tech" style="min-height: 32px; padding: 5px 12px; font-size: 0.78rem;">Save</button>
+                  <button type="button" class="btn btn--ghost js-cancel-tech" style="min-height: 32px; padding: 5px 12px; font-size: 0.78rem;">Cancel</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-links-row">
+              <div class="js-links-display" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; width: 100%; justify-content: space-between;">
+                <span class="project-link-empty">Optional GitHub / Demo links not added</span>
+                <button type="button" class="btn btn--ghost js-edit-links" style="min-height: 30px; padding: 4px 10px; font-size: 0.75rem;">Add Links</button>
+              </div>
+              <div class="js-links-editor" style="display: none; width: 100%;">
+                <input type="url" class="editable-inline-input js-github-input" placeholder="GitHub URL (https://...)" style="width: 100%; margin-bottom: 6px;" aria-label="GitHub URL for Sakhi">
+                <input type="url" class="editable-inline-input js-demo-input" placeholder="Live Demo URL (https://...)" style="width: 100%; margin-bottom: 8px;" aria-label="Live Demo URL for Sakhi">
+                <div style="display: flex; gap: 8px;">
+                  <button type="button" class="btn btn--primary js-save-links" style="min-height: 32px; padding: 5px 12px; font-size: 0.78rem;">Save Links</button>
+                  <button type="button" class="btn btn--ghost js-cancel-links" style="min-height: 32px; padding: 5px 12px; font-size: 0.78rem;">Cancel</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02: 3D Visualisation of a Cube -->
+          <article class="card card--interactive project-card reveal" data-project-id="cube3d">
+            <div>
+              <span class="badge badge--accent" style="margin-bottom: 10px;">Computer Graphics</span>
+              <h3 class="project-title" style="font-size: 1.26rem;">3D Visualisation of a Cube.</h3>
+            </div>
+
+            <div class="project-preview" aria-label="Interactive 3D cube preview">
+              <span class="project-preview-label">Preview · 3D Geometry</span>
+              <div class="cube-scene">
+                <div class="cube-3d" id="previewCube3d">
+                  <div class="cube-face cube-face--front"></div>
+                  <div class="cube-face cube-face--back"></div>
+                  <div class="cube-face cube-face--right"></div>
+                  <div class="cube-face cube-face--left"></div>
+                  <div class="cube-face cube-face--top"></div>
+                  <div class="cube-face cube-face--bottom"></div>
+                </div>
+              </div>
+              <button type="button" class="btn btn--ghost" id="toggleCubeSpin" style="min-height: 30px; padding: 4px 12px; font-size: 0.74rem; margin-top: 8px;">Pause Rotation</button>
+            </div>
+
+            <p style="color: var(--text-secondary); font-size: 0.93rem;">
+              A computer graphics academic project focused on three-dimensional cube visualisation.
+            </p>
+
+            <div>
+              <div class="project-tech-row">
+                <span class="hero-meta-label">Technologies (Editable)</span>
+                <button type="button" class="btn btn--ghost js-edit-tech" style="min-height: 30px; padding: 4px 10px; font-size: 0.75rem;">Edit Tech</button>
+              </div>
+              <p class="js-tech-display" style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--accent-blue); margin-top: 6px;">
+                Computer Graphics, 3D Transformations
+              </p>
+              <div class="js-tech-editor" style="display: none; margin-top: 8px;">
+                <input type="text" class="editable-inline-input js-tech-input" style="width: 100%; margin-bottom: 8px;" aria-label="Edit technologies for 3D Cube">
+                <div style="display: flex; gap: 8px;">
+                  <button type="button" class="btn btn--primary js-save-tech" style="min-height: 32px; padding: 5px 12px; font-size: 0.78rem;">Save</button>
+                  <button type="button" class="btn btn--ghost js-cancel-tech" style="min-height: 32px; padding: 5px 12px; font-size: 0.78rem;">Cancel</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-links-row">
+              <div class="js-links-display" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; width: 100%; justify-content: space-between;">
+                <span class="project-link-empty">Optional GitHub / Demo links not added</span>
+                <button type="button" class="btn btn--ghost js-edit-links" style="min-height: 30px; padding: 4px 10px; font-size: 0.75rem;">Add Links</button>
+              </div>
+              <div class="js-links-editor" style="display: none; width: 100%;">
+                <input type="url" class="editable-inline-input js-github-input" placeholder="GitHub URL (https://...)" style="width: 100%; margin-bottom: 6px;" aria-label="GitHub URL for 3D Cube">
+                <input type="url" class="editable-inline-input js-demo-input" placeholder="Live Demo URL (https://...)" style="width: 100%; margin-bottom: 8px;" aria-label="Live Demo URL for 3D Cube">
+                <div style="display: flex; gap: 8px;">
+                  <button type="button" class="btn btn--primary js-save-links" style="min-height: 32px; padding: 5px 12px; font-size: 0.78rem;">Save Links</button>
+                  <button type="button" class="btn btn--ghost js-cancel-links" style="min-height: 32px; padding: 5px 12px; font-size: 0.78rem;">Cancel</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 03: Sliding Window Protocol Simulation -->
+          <article class="card card--interactive project-card reveal" data-project-id="sliding-window">
+            <div>
+              <span class="badge badge--lavender" style="margin-bottom: 10px;">Computer Networks</span>
+              <h3 class="project-title" style="font-size: 1.26rem;">Sliding Window Protocol Simulation.</h3>
+            </div>
+
+            <div class="project-preview" aria-label="Interactive sliding window protocol preview">
+              <span class="project-preview-label">Preview · Window Size 3</span>
+              <div class="window-sim" id="windowSimFrames">
+                <span class="frame-box is-in-window">F0</span>
+                <span class="frame-box is-in-window">F1</span>
+                <span class="frame-box is-in-window">F2</span>
+                <span class="frame-box">F3</span>
+                <span class="frame-box">F4</span>
+                <span class="frame-box">F5</span>
+              </div>
+              <button type="button" class="btn btn--ghost" id="stepWindowBtn" style="min-height: 30px; padding: 4px 12px; font-size: 0.74rem;">Slide Window</button>
+            </div>
+
+            <p style="color: var(--text-secondary); font-size: 0.93rem;">
+              A computer networks academic project demonstrating the working of the Sliding Window Protocol through simulation.
+            </p>
+
+            <div>
+              <div class="project-tech-row">
+                <span class="hero-meta-label">Technologies (Editable)</span>
+                <button type="button" class="btn btn--ghost js-edit-tech" style="min-height: 30px; padding: 4px 10px; font-size: 0.75rem;">Edit Tech</button>
+              </div>
+              <p class="js-tech-display" style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--accent-blue); margin-top: 6px;">
+                Computer Networks, Flow Control Simulation
+              </p>
+              <div class="js-tech-editor" style="display: none; margin-top: 8px;">
+                <input type="text" class="editable-inline-input js-tech-input" style="width: 100%; margin-bottom: 8px;" aria-label="Edit technologies for Sliding Window">
+                <div style="display: flex; gap: 8px;">
+                  <button type="button" class="btn btn--primary js-save-tech" style="min-height: 32px; padding: 5px 12px; font-size: 0.78rem;">Save</button>
+                  <button type="button" class="btn btn--ghost js-cancel-tech" style="min-height: 32px; padding: 5px 12px; font-size: 0.78rem;">Cancel</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-links-row">
+              <div class="js-links-display" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; width: 100%; justify-content: space-between;">
+                <span class="project-link-empty">Optional GitHub / Demo links not added</span>
+                <button type="button" class="btn btn--ghost js-edit-links" style="min-height: 30px; padding: 4px 10px; font-size: 0.75rem;">Add Links</button>
+              </div>
+              <div class="js-links-editor" style="display: none; width: 100%;">
+                <input type="url" class="editable-inline-input js-github-input" placeholder="GitHub URL (https://...)" style="width: 100%; margin-bottom: 6px;" aria-label="GitHub URL for Sliding Window">
+                <input type="url" class="editable-inline-input js-demo-input" placeholder="Live Demo URL (https://...)" style="width: 100%; margin-bottom: 8px;" aria-label="Live Demo URL for Sliding Window">
+                <div style="display: flex; gap: 8px;">
+                  <button type="button" class="btn btn--primary js-save-links" style="min-height: 32px; padding: 5px 12px; font-size: 0.78rem;">Save Links</button>
+                  <button type="button" class="btn btn--ghost js-cancel-links" style="min-height: 32px; padding: 5px 12px; font-size: 0.78rem;">Cancel</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         E. INTERESTS SECTION
+         ================================================================ -->
+    <section class="section" id="interests" aria-labelledby="interests-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 · Interests</span>
+          <h2 class="section-title" id="interests-heading">Focus areas &amp; <span class="text-gradient">personal interests.</span></h2>
+        </div>
+
+        <div class="interests-grid">
+          <article class="card card--interactive interest-card reveal">
+            <span class="interest-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </span>
+            <div>
+              <h3 class="skill-name" style="font-size: 1rem;">Web Design &amp; Development</h3>
+              <p class="skill-desc" style="margin-top: 4px;">Designing responsive, clean user interfaces.</p>
+            </div>
+          </article>
+
+          <article class="card card--interactive interest-card reveal">
+            <span class="interest-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                <path d="M12 17h.01"></path>
+              </svg>
+            </span>
+            <div>
+              <h3 class="skill-name" style="font-size: 1rem;">Problem Solving</h3>
+              <p class="skill-desc" style="margin-top: 4px;">Breaking down logical &amp; software challenges.</p>
+            </div>
+          </article>
+
+          <article class="card card--interactive interest-card reveal">
+            <span class="interest-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M4.93 4.93l14.14 14.14"></path>
+                <path d="M19.07 4.93 4.93 19.07"></path>
+              </svg>
+            </span>
+            <div>
+              <h3 class="skill-name" style="font-size: 1rem;">Sports</h3>
+              <p class="skill-desc" style="margin-top: 4px;">Teamwork, focus, and active discipline.</p>
+            </div>
+          </article>
+
+          <article class="card card--interactive interest-card reveal">
+            <span class="interest-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"></path>
+              </svg>
+            </span>
+            <div>
+              <h3 class="skill-name" style="font-size: 1rem;">Learning New Technologies</h3>
+              <p class="skill-desc" style="margin-top: 4px;">Exploring modern tools and developer workflows.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         F. CONTACT ME SECTION
+         ================================================================ -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 · Contact Me</span>
+          <h2 class="section-title" id="contact-heading">Get <span class="text-gradient">in touch.</span></h2>
+          <p class="section-subtitle">
+            Reach out directly via email or phone, or test the validated inquiry form below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card reveal">
+            <h3 class="edu-degree" style="margin-bottom: 18px;">Contact Details</h3>
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-label">Name</div>
+                  <div class="contact-value">DEVANAGOUDA</div>
+                </div>
+              </div>
+
+              <div class="contact-item" style="justify-content: space-between; align-items: center; flex-wrap: wrap;">
+                <div style="display: flex; align-items: flex-start; gap: 14px;">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="contact-label">Email</div>
+                    <a class="contact-value" href="mailto:devanagouda816@gmail.com" style="text-decoration: underline; text-decoration-color: var(--border-medium);">devanagouda816@gmail.com</a>
+                  </div>
+                </div>
+                <button type="button" class="btn btn--ghost" id="copyEmailBtn" data-email="devanagouda816@gmail.com" style="min-height: 36px; padding: 6px 12px; font-size: 0.78rem;">
+                  Copy Email
+                </button>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-label">Phone</div>
+                  <a class="contact-value" href="tel:9353387988">9353387988</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-label">Location</div>
+                  <div class="contact-value">Dairy Circle, Hassan, Karnataka, India.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3 class="edu-degree" style="margin-bottom: 6px;">Message Validation Form</h3>
+            <p class="skill-desc" style="margin-bottom: 18px;">
+              Validates your inputs locally. No backend email service is attached, so please use the direct email link to send an actual email.
+            </p>
+
+            <form id="contactForm" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="senderName">Your Name</label>
+                <input class="form-control" type="text" id="senderName" name="name" placeholder="Enter your full name" required minlength="2">
+                <span class="form-error" id="nameError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="senderEmail">Email Address</label>
+                <input class="form-control" type="email" id="senderEmail" name="email" placeholder="name@example.com" required>
+                <span class="form-error" id="emailError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="senderMessage">Message</label>
+                <textarea class="form-control" id="senderMessage" name="message" rows="4" placeholder="Write your message here..." required minlength="10"></textarea>
+                <span class="form-error" id="messageError" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn--primary" style="width: 100%;">
+                <span>Validate Message</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </button>
+
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <div class="toast" id="toastNotice" role="status" aria-live="polite"></div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="currentYear">2026</span> DEVAN (DEVANAGOUDA) · DREAM • LEARN • ACHIEVE
+      </p>
+      <div class="footer-links">
+        <a href="index.html" data-transition>Home</a>
+        <a href="resume.html" data-transition>Resume</a>
+        <a href="biodata.html" data-transition>Bio-data</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- jQuery CDN + Custom Script -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
